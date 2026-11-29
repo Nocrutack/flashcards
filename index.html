@@ -627,7 +627,7 @@
       buildSidebarCategories();
       updateView();
     }
-
+// changes real life a today, localstorage category, common noun context array return dynamic// 5
     function loadDefaultCards() {
       cards = [
         { front: "Apple", back: "Manzana", level: "A1", category: "Common Noun", context: "Sustantivo común contable", tenses: Array(12).fill('') },
@@ -665,7 +665,7 @@
         const div = document.createElement('div');
         div.className = "flex flex-col gap-1";
         div.innerHTML = `
-          <label class="text-[11px] font-semibold text-slate-400">${name}</label>
+          <label class="text-[18px] font-semibold text-slate-400">${name}</label>
           <input type="text" id="tense-input-${idx}" value="${card.tenses[idx] || ''}" placeholder="Ej. I ${name.toLowerCase()}..." class="bg-slate-900 border border-slate-700 rounded-lg px-3 py-1.5 text-white text-xs focus:outline-none focus:border-indigo-500 transition">
         `;
         grid.appendChild(div);
